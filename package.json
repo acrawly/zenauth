@@ -10,8 +10,8 @@
   "license": "MIT",
   "dependencies": {
     "express": "^4.13.4",
-    "jsonwebtoken": "^5.7.0",
-    "passport": "^0.3.2",
+    "jsonwebtoken": "^9.0.3",
+    "passport": "^0.7.0",
     "passport-windowsauth": "^1.0.0",
     "underscore": "^1.8.3",
     "uuid": "^2.0.1"
